@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="format-detection" content="telephone=no" />
+    <meta
+      name="description"
+      content="每天进步一点点，张磊的个人主页，入口包含博客、简历、财经指数趋势、前端学习记录和 GitHub。"
+    />
+    <meta name="keywords" content="每天进步一点点,feroad,张磊,个人主页,财经指数趋势" />
+    <meta name="theme-color" content="#f4f1e8" />
+    <title>每天进步一点点</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <section class="intro" aria-labelledby="site-title">
+        <p class="eyebrow">FEROAD.COM</p>
+        <h1 id="site-title">每天进步一点点</h1>
+        <p class="intro-copy">你迈出的步伐不非得很大，只要是在往正确的方向前行即可。</p>
+      </section>
+
+      <section class="link-grid" aria-label="站点入口">
+        <a class="tile tile-resume" href="https://resume.feroad.com" aria-label="打开简历页">
+          <span class="tile-kicker">Resume</span>
+          <span class="tile-title">简历页</span>
+          <span class="tile-desc">项目经历、工作履历与个人信息。</span>
+          <span class="tile-mark" aria-hidden="true">CV</span>
+        </a>
+
+        <a class="tile tile-blog tile-large" href="https://blog.feroad.com" aria-label="打开我的博客">
+          <span class="tile-kicker">Writing</span>
+          <span class="tile-title">我的博客</span>
+          <span class="tile-desc">代码、产品和日常思考的长期记录。</span>
+          <span class="tile-lines" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </span>
+        </a>
+
+        <a class="tile tile-money tile-large" href="https://money.feroad.com" aria-label="打开财经指数趋势">
+          <span class="tile-kicker">Market</span>
+          <span class="tile-title">财经指数趋势</span>
+          <span class="tile-desc">A 股、港股与美股关键指数趋势入口。</span>
+          <svg class="trend-chart" viewBox="0 0 360 180" role="img" aria-label="财经指数趋势示意图">
+            <g class="chart-grid">
+              <path d="M24 36H336M24 72H336M24 108H336M24 144H336" />
+              <path d="M88 22V158M152 22V158M216 22V158M280 22V158" />
+            </g>
+            <path class="trend trend-a" d="M24 128C57 118 64 88 96 94C130 100 130 44 166 55C202 66 206 126 241 104C278 82 286 38 336 42" />
+            <path class="trend trend-b" d="M24 86C62 66 88 122 118 112C152 101 156 68 188 74C226 82 229 136 264 124C298 112 306 75 336 82" />
+            <path class="trend trend-c" d="M24 146C56 142 70 128 103 132C136 136 144 92 178 96C212 100 218 66 250 72C287 79 302 50 336 54" />
+            <g class="chart-dots">
+              <circle cx="336" cy="42" r="5" />
+              <circle cx="336" cy="82" r="5" />
+              <circle cx="336" cy="54" r="5" />
+            </g>
+          </svg>
+          <span class="market-tags" aria-hidden="true">
+            <span>沪深</span>
+            <span>港股</span>
+            <span>美股</span>
+          </span>
+        </a>
+
+        <a class="tile tile-start" href="https://start.feroad.com" aria-label="打开前端入门">
+          <span class="tile-kicker">Start</span>
+          <span class="tile-title">前端入门</span>
+          <span class="tile-desc">早期摸索前端时留下的练习过程。</span>
+          <span class="tile-mark" aria-hidden="true">&lt;/&gt;</span>
+        </a>
+
+        <a class="tile tile-github" href="https://github.com/geekzhanglei" aria-label="打开 GitHub">
+          <span class="tile-kicker">Code</span>
+          <span class="tile-title">GitHub</span>
+          <span class="tile-desc">一些公开项目和长期维护的小工具。</span>
+          <span class="tile-mark" aria-hidden="true">GH</span>
+        </a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="beian-link" href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">京ICP备20008946号-1</a>
+    </footer>
+  </body>
+</html>

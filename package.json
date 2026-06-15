@@ -1,0 +1,16 @@
+{
+  "name": "feroadhome",
+  "version": "1.0.0",
+  "description": "Static homepage for www.feroad.com",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.26.1",
+  "scripts": {
+    "dev": "node scripts/dev-server.mjs",
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/dev-server.mjs dist"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
