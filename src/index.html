@@ -6,11 +6,12 @@
     <meta name="format-detection" content="telephone=no" />
     <meta
       name="description"
-      content="每天进步一点点，张磊的个人主页，入口包含博客、简历、财经指数趋势、前端学习记录和 GitHub。"
+      content="每天进步一点点，张磊的个人主页，入口包含博客、简历、微信小程序、财经指数趋势和旧项目入口。"
     />
-    <meta name="keywords" content="每天进步一点点,feroad,张磊,个人主页,财经指数趋势" />
+    <meta name="keywords" content="每天进步一点点,feroad,张磊,个人主页,微信小程序,财经指数趋势" />
     <meta name="theme-color" content="#f4f1e8" />
     <title>每天进步一点点</title>
+    <link rel="icon" href="./assets/favicon.ico" sizes="any" />
     <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
@@ -40,6 +41,16 @@
           </span>
         </a>
 
+        <section class="tile tile-miniprogram" aria-label="微信小程序">
+          <span class="tile-kicker">Mini Program</span>
+          <span class="tile-title">微信小程序</span>
+          <span class="tile-desc">查询热映美剧、热映电影的小程序，还能继续扫码使用。</span>
+          <div class="mini-program-body">
+            <img class="mini-program-logo" src="./assets/miniprogram-logo.png" alt="" aria-hidden="true" />
+            <img class="mini-program-qr" src="./assets/miniprogram.png" alt="微信小程序二维码" />
+          </div>
+        </section>
+
         <a class="tile tile-money tile-large" href="https://money.feroad.com" aria-label="打开财经指数趋势">
           <span class="tile-kicker">Market</span>
           <span class="tile-title">财经指数趋势</span>
@@ -64,20 +75,44 @@
             <span>美股</span>
           </span>
         </a>
+      </section>
 
-        <a class="tile tile-start" href="https://start.feroad.com" aria-label="打开前端入门">
-          <span class="tile-kicker">Start</span>
-          <span class="tile-title">前端入门</span>
-          <span class="tile-desc">早期摸索前端时留下的练习过程。</span>
-          <span class="tile-mark" aria-hidden="true">&lt;/&gt;</span>
+      <section class="quick-links" aria-label="其他入口">
+        <a class="quick-link" href="https://demo.feroad.com">
+          <img src="./assets/demo.png" alt="" aria-hidden="true" />
+          <span>
+            <strong>demo页</strong>
+            <em>一些随手做的小实验</em>
+          </span>
         </a>
-
-        <a class="tile tile-github" href="https://github.com/geekzhanglei" aria-label="打开 GitHub">
-          <span class="tile-kicker">Code</span>
-          <span class="tile-title">GitHub</span>
-          <span class="tile-desc">一些公开项目和长期维护的小工具。</span>
-          <span class="tile-mark" aria-hidden="true">GH</span>
+        <a class="quick-link" href="https://start.feroad.com">
+          <img src="./assets/start.png" alt="" aria-hidden="true" />
+          <span>
+            <strong>前端入门</strong>
+            <em>早期学习练习记录</em>
+          </span>
         </a>
+        <a class="quick-link" href="https://github.com/geekzhanglei">
+          <img src="./assets/github.png" alt="" aria-hidden="true" />
+          <span>
+            <strong>GitHub</strong>
+            <em>公开项目和工具</em>
+          </span>
+        </a>
+        <a class="quick-link" href="https://weibo.com/u/5671859298">
+          <img src="./assets/weibo-logo.png" alt="" aria-hidden="true" />
+          <span>
+            <strong>微博</strong>
+            <em>个人社交入口</em>
+          </span>
+        </a>
+        <span class="quick-link quick-link-muted">
+          <img src="./assets/public-logo.png" alt="" aria-hidden="true" />
+          <span>
+            <strong>微信公众号</strong>
+            <em>偶尔更新的旧入口</em>
+          </span>
+        </span>
       </section>
     </main>
 
