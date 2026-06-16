@@ -83,15 +83,15 @@ h1 {
 
 .link-grid {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  grid-auto-rows: minmax(190px, auto);
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  grid-auto-rows: minmax(260px, auto);
   gap: 16px;
 }
 
 .tile {
   position: relative;
   display: flex;
-  min-height: 190px;
+  min-height: 260px;
   overflow: hidden;
   flex-direction: column;
   justify-content: flex-start;
@@ -119,7 +119,7 @@ h1 {
 }
 
 .tile-large {
-  grid-column: span 2;
+  grid-column: auto;
 }
 
 .tile-kicker {
@@ -160,6 +160,7 @@ h1 {
 }
 
 .tile-resume {
+  grid-column: span 7;
   color: #fffdf7;
   background:
     linear-gradient(135deg, rgba(255, 255, 255, 0.12), transparent 54%),
@@ -176,6 +177,7 @@ h1 {
 }
 
 .tile-blog {
+  grid-column: span 5;
   background:
     linear-gradient(135deg, rgba(255, 255, 255, 0.62), rgba(255, 255, 255, 0.2)),
     #f3cf72;
@@ -204,6 +206,7 @@ h1 {
 }
 
 .tile-money {
+  grid-column: span 7;
   color: #f8fbf4;
   background:
     linear-gradient(135deg, rgba(255, 255, 255, 0.08), transparent 52%),
@@ -216,6 +219,7 @@ h1 {
 }
 
 .tile-miniprogram {
+  grid-column: span 5;
   color: #fffdf7;
   background:
     linear-gradient(135deg, rgba(255, 255, 255, 0.12), transparent 56%),
@@ -359,13 +363,10 @@ h1 {
 }
 
 .quick-link em {
-  overflow: hidden;
   color: var(--muted);
   font-size: 0.78rem;
   font-style: normal;
   line-height: 1.35;
-  text-overflow: ellipsis;
-  white-space: nowrap;
 }
 
 .quick-link-muted {
@@ -400,6 +401,16 @@ h1 {
 
   .link-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-auto-rows: minmax(220px, auto);
+  }
+
+  .tile,
+  .tile-large,
+  .tile-money,
+  .tile-blog,
+  .tile-miniprogram,
+  .tile-resume {
+    grid-column: auto;
   }
 
   .quick-links {
