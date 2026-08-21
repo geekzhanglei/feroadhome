@@ -216,6 +216,7 @@ h1 {
 .tile-game {
   grid-column: span 12;
   min-height: 300px;
+  padding-right: min(42%, 390px);
   color: #f4fbff;
   background:
     radial-gradient(circle at 76% 26%, rgba(53, 173, 255, 0.22), transparent 32%),
@@ -473,11 +474,16 @@ h1 {
   .tile,
   .tile-large,
   .tile-money,
-  .tile-game,
   .tile-blog,
   .tile-miniprogram,
   .tile-resume {
     grid-column: auto;
+  }
+
+  .tile-game {
+    grid-column: 1 / -1;
+    min-height: 280px;
+    padding-right: 34%;
   }
 
   .quick-links {
@@ -525,7 +531,9 @@ h1 {
   }
 
   .tile-game {
+    grid-column: 1 / -1;
     min-height: 290px;
+    padding-right: 20px;
   }
 
   .tile-game .tile-desc {
