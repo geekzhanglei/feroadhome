@@ -213,6 +213,72 @@ h1 {
     #18241f;
 }
 
+.tile-game {
+  grid-column: span 12;
+  min-height: 300px;
+  color: #f4fbff;
+  background:
+    radial-gradient(circle at 76% 26%, rgba(53, 173, 255, 0.22), transparent 32%),
+    linear-gradient(135deg, #14251f 0%, #101a1c 52%, #111925 100%);
+}
+
+.tile-game .tile-kicker,
+.tile-game .tile-desc {
+  color: rgba(225, 241, 248, 0.72);
+}
+
+.tile-game .tile-desc {
+  max-width: 28rem;
+}
+
+.game-cta {
+  display: inline-flex;
+  width: fit-content;
+  align-items: center;
+  gap: 8px;
+  margin-top: auto;
+  border: 1px solid rgba(95, 200, 255, 0.42);
+  border-radius: 999px;
+  padding: 8px 13px;
+  color: #b9e9ff;
+  font-size: 0.82rem;
+  font-weight: 750;
+}
+
+.game-art {
+  position: absolute;
+  right: 2%;
+  bottom: 0;
+  width: min(46%, 480px);
+  height: 100%;
+  pointer-events: none;
+}
+
+.game-grid {
+  position: absolute;
+  right: -8%;
+  bottom: -22%;
+  width: 108%;
+  aspect-ratio: 1.75;
+  transform: rotate(-4deg) skewY(-7deg);
+  border: 1px solid rgba(95, 200, 255, 0.2);
+  background:
+    linear-gradient(90deg, rgba(95, 200, 255, 0.14) 1px, transparent 1px) 0 0 / 42px 42px,
+    linear-gradient(0deg, rgba(95, 200, 255, 0.12) 1px, transparent 1px) 0 0 / 42px 42px,
+    linear-gradient(145deg, rgba(52, 113, 73, 0.72), rgba(21, 45, 37, 0.88));
+  box-shadow: 0 0 60px rgba(31, 139, 207, 0.12);
+}
+
+.game-tank {
+  position: absolute;
+  right: 15%;
+  bottom: 4%;
+  width: 210px;
+  height: 210px;
+  background: url('./assets/game-tank.png') 0 0 / 200% 200% no-repeat;
+  filter: drop-shadow(0 18px 22px rgba(0, 0, 0, 0.48));
+}
+
 .tile-money .tile-kicker,
 .tile-money .tile-desc {
   color: rgba(248, 251, 244, 0.72);
@@ -407,6 +473,7 @@ h1 {
   .tile,
   .tile-large,
   .tile-money,
+  .tile-game,
   .tile-blog,
   .tile-miniprogram,
   .tile-resume {
@@ -455,6 +522,26 @@ h1 {
 
   .tile-money {
     min-height: 300px;
+  }
+
+  .tile-game {
+    min-height: 290px;
+  }
+
+  .tile-game .tile-desc {
+    max-width: 70%;
+  }
+
+  .game-art {
+    right: -16%;
+    width: 76%;
+    opacity: 0.72;
+  }
+
+  .game-tank {
+    right: 20%;
+    width: 170px;
+    height: 170px;
   }
 
   .tile-miniprogram {
